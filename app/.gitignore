@@ -1,0 +1,64 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jar
+*.war
+*.ear
+
+# Files for the ART/Dalvik VM
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+
+# Gradle files
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Local configuration file (SDK path, etc.)
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/vcs.xml
+.idea/migration.xml
+.idea/gradle.xml
+.idea/misc.xml
+.idea/runConfigurations.xml
+.idea/encodings.xml
+.idea/codeStyles/
+.idea/inspectionProfiles/
+.idea/kotlinScriptingSettings.xml
+*.ipr
+*.iws
+
+# Keystores and signing materials
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+
+# External native build folder generated in Android Studio adopted projects
+.cxx/
+externalNativeBuild/
+
+# Log files
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
